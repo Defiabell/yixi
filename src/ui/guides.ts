@@ -1,4 +1,5 @@
 import { localeOf, translator } from '../i18n'
+import { moreWorks } from './more-works'
 import { DEFAULT_THEME, escapeHtml, langSwitch, page } from './layout'
 import { GUIDES_REVIEWED, GUIDE_PATHS, askAiRow, guideDescription, guideJsonLd, guideTitle, type GuidePath } from './seo'
 
@@ -50,6 +51,7 @@ ${comparison ? `<p>${t("两者都可以在刷手机之前加一道暂停。一�
 ${askAiRow(t, canonical, title)}
 <p><a href="https://github.com/Defiabell">Defiabell</a> · <time datetime="${GUIDES_REVIEWED}">${GUIDES_REVIEWED}</time></p>
 <nav class="related"><a href="/guides/iphone-shortcuts">${t("iPhone 快捷指令教程：打开 App 前先呼吸十秒")}</a><br><a href="/compare/one-sec">${t("一息与 one sec：安装、功能和隐私比较")}</a><br><a href="https://github.com/Defiabell/yixi">GitHub</a></nav>
+${moreWorks(t)}
 <p>${langSwitch(loc, url.search)}</p></main>`,
   })
 }
@@ -72,6 +74,7 @@ li{margin-bottom:1rem}a{color:inherit;text-underline-offset:4px}nav,.related{col
 .related{border-top:1px solid var(--rule);padding-top:1.5rem;margin-top:3rem}
 .table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.92rem}caption{text-align:left;color:var(--dim);margin-bottom:.7rem}
 th,td{text-align:left;vertical-align:top;padding:.8rem;border-bottom:1px solid var(--rule);min-width:8rem}th{font-weight:500}
+.more{color:var(--dim);font-size:.92rem;margin-top:1.5rem}
 .ask-ai{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:2.5rem;font-size:.85rem;color:var(--dim)}
 .ask-ai a{display:inline-block;padding:.15rem .7rem;border:1px solid var(--rule);border-radius:999px;text-decoration:none;color:var(--dim)}
 .ask-ai a:hover{color:var(--fg);border-color:var(--fg)}

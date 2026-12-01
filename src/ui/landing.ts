@@ -1,6 +1,7 @@
 import { DEFAULT_THEME, langSwitch, page } from './layout'
 import { inAppBrowserPattern } from '../inapp'
 import { localeOf, translator } from '../i18n'
+import { moreWorks } from './more-works'
 import { landingDescription, landingJsonLd, landingTitle } from './seo'
 
 /**
@@ -104,6 +105,7 @@ export function renderLanding(request: Request, origin = new URL(request.url).or
 <p class="foot">${t('已经有别人发给你的 token 了？<a href="/claim">给它绑上邮箱和密码</a>，别重新注册——\n重新注册会拿到一把新的，旧记录就找不回来了。<br>\n配到 iPhone 上的一步一步说明在<a href="/setup">怎么配</a>，登录之后打开就行。<br>\n源码 · <a href="https://github.com/Defiabell/yixi" rel="noreferrer">github.com/Defiabell/yixi</a>')}<br>
 ${t('作者：Jinkun · <a href="https://defiabell.com/" rel="author">defiabell.com</a>')}</p>
 <p><a href="/guides/iphone-shortcuts">${t("iPhone 快捷指令教程：打开 App 前先呼吸十秒")}</a><br><a href="/compare/one-sec">${t("一息与 one sec：安装、功能和隐私比较")}</a></p>
+${moreWorks(t)}
 <p class="lang">${langLine}</p>
 </main>`,
   })
@@ -212,6 +214,8 @@ li::marker{color:var(--faint)}
 .looks.go a:first-child{background:var(--stop-bg);color:var(--stop-fg);border-color:var(--stop-border)}
 .foot{margin-top:4rem;color:var(--faint);font-size:.87rem;line-height:1.9}
 .foot a{color:var(--dim);text-underline-offset:3px}
+.more{margin-top:1rem;color:var(--faint);font-size:.87rem;line-height:1.9}
+.more a{color:var(--dim);text-underline-offset:3px}
 .lang{margin:1.4rem 0 0;color:var(--faint);font-size:.85rem}
 .lang a{color:var(--dim);text-underline-offset:3px}
 `
