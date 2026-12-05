@@ -260,8 +260,8 @@ export const EN: Record<string, string> = {
     'Already have a token somebody sent you? <a href="/claim">Attach an email address and a password to it</a> rather than signing up again —\nsigning up again hands you a new one, and the old records are out of reach.<br>\nThe step-by-step for setting it up on an iPhone is under <a href="/setup">Guide</a>, once you have signed in.<br>\nSource · <a href="https://github.com/Defiabell/yixi" rel="noreferrer">github.com/Defiabell/yixi</a>',
   '作者：Jinkun · <a href="https://defiabell.com/" rel="author">defiabell.com</a>':
     'By Jinkun · <a href="https://defiabell.com/" rel="author">defiabell.com</a>',
-  '更多作品：<a href="https://workout.defiabell.com/">一练</a>（四练上下肢训练计划） · <a href="https://tingyu.defiabell.com/">听雨</a>（雨滴弹出一支曲子） · <a href="https://campfire.defiabell.com/">一堆火</a>（所有人共用的篝火）':
-    'More from the author: <a href="https://workout.defiabell.com/">Yilian</a> (a four-day upper/lower-body training plan) · <a href="https://tingyu.defiabell.com/">Tingyu</a> (raindrops play a tune) · <a href="https://campfire.defiabell.com/">Yi Dui Huo</a> (a campfire everyone shares)',
+  '更多作品：<a href="https://workout.defiabell.com/">一练</a>（四练上下肢训练计划） · <a href="https://rain.defiabell.com/">听雨</a>（雨滴弹出一支曲子） · <a href="https://campfire.defiabell.com/">一堆火</a>（所有人共用的篝火）':
+    'More from the author: <a href="https://workout.defiabell.com/">Yilian</a> (a four-day upper/lower-body training plan) · <a href="https://rain.defiabell.com/">Tingyu</a> (raindrops play a tune) · <a href="https://campfire.defiabell.com/">Yi Dui Huo</a> (a campfire everyone shares)',
 
   // --- the account pages (src/ui/account.ts) ---------------------------------
   // The four pages a stranger or a signed-in reader meets around their own
